@@ -1,0 +1,14 @@
+===== KNN测试准确率 =====
+k=3, test_accuracy=0.713740
+k=4, test_accuracy=0.706107
+k=5, test_accuracy=0.709924
+k=6, test_accuracy=0.706107
+k=7, test_accuracy=0.709924
+k=8, test_accuracy=0.725191
+k=9, test_accuracy=0.755725
+k=10, test_accuracy=0.740458
+
+最优k值: 9
+最高测试准确率: 0.755725
+
+KD-tree测试准确率（Age、Fare，5近邻投票）: 0.648855

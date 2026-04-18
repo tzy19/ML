@@ -1,0 +1,15 @@
+depth=0, axis=Age, train_idx=522, point=(-0.124, -0.161), label=0
+depth=1, axis=Fare, train_idx=380, point=(-0.912, -0.447), label=0
+depth=2, axis=Age, train_idx=559, point=(-0.518, -0.518), label=0
+depth=3, axis=Fare, train_idx=820, point=(-0.833, -0.521), label=0
+depth=3, axis=Fare, train_idx=419, point=(-0.282, -0.522), label=0
+depth=2, axis=Age, train_idx=918, point=(-0.676, 4.690), label=1
+depth=3, axis=Fare, train_idx=930, point=(-2.173, -0.111), label=0
+depth=3, axis=Fare, train_idx=647, point=(-0.361, -0.068), label=1
+depth=1, axis=Fare, train_idx=39, point=(0.112, -0.252), label=0
+depth=2, axis=Age, train_idx=986, point=(0.191, -0.518), label=0
+depth=3, axis=Fare, train_idx=709, point=(-0.124, -0.518), label=0
+depth=3, axis=Fare, train_idx=502, point=(2.633, -0.486), label=1
+depth=2, axis=Age, train_idx=1028, point=(0.742, 3.645), label=0
+depth=3, axis=Fare, train_idx=183, point=(0.506, 0.139), label=0
+depth=3, axis=Fare, train_idx=702, point=(1.845, 0.372), label=1
